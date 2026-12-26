@@ -49,4 +49,4 @@ The game looks for a new version when it starts, loads only the parts that chang
 
 ## Thanks to
 
-[Godot Engine](https://godotengine.org/license) (MIT) and the typeface [Barlow](https://github.com/jpt/barlow) (SIL Open Font License 1.1, see `OFL.txt`). Everything else was made for this game.
+[Godot Engine](https://godotengine.org/license) (MIT) and the typeface [Barlow](https://github.com/jpt/barlow) (SIL Open Font License 1.1, see `third-party/Barlow-OFL.txt`). Everything else was made for this game.
