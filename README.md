@@ -33,7 +33,7 @@ Fight your way through the night, phase by phase: clear the streets of the Sunle
 |---|---|
 | ![](pictures/corvin.jpg) | ![](pictures/puddles.jpg) |
 
-![Ember lets the meteors fall](pictures/ember.jpg)
+![Ember on Lantern Row](pictures/ember.jpg)
 
 Every hero has five abilities, an ultimate and one long path of traits. It leads in one direction and forks eight times: at every fork you take one of two sides, and each side changes how the hero fights. Dax's shots explode, or his repeater becomes a heavy rifle that goes through everything. Kiro cuts twice, or sends blades of wind ahead. Points can be taken back at any time, and three builds can be saved per hero.
 
