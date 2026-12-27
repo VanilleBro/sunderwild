@@ -4,9 +4,11 @@ The sun is broken. The night has a king. A roguelite co-op action game in third 
 
 **[Download for Windows](https://github.com/VanilleBro/sunderwild/releases/latest/download/Sunderwild.exe)** · one file, no installer, updates itself
 
-![Tora on the Market Square](pictures/tora.jpg)
+![SUNDERWILD](pictures/home.jpg)
 
-Fight your way through the night, phase by phase: clear the streets of the Sunless, break barriers and seals, protect the last sun stone. Between the phases you choose omens that change how you fight. At the end somebody is waiting who does not want to see the morning. What falls from your foes stays yours, and so does everything your hero has learned.
+Fight your way through the night, phase by phase: clear the streets of the Sunless, break barriers and seals, protect the last sun stone. Between the phases you choose omens that change how you fight. At the end somebody is waiting who does not want to see the morning. High above hangs the broken sun: its gold runs through the cracks of the ground, and where you win, the light comes back. What falls from your foes stays yours, and so does everything your hero has learned.
+
+![Tora on the Market Square](pictures/tora.jpg)
 
 ## Heroes
 
@@ -19,9 +21,13 @@ Fight your way through the night, phase by phase: clear the streets of the Sunle
 | **Iris, the Moon Prism** | Moon blades and prisms | Bundles light into a beam, opens black holes and brings down the moon. |
 | **Oswin, the Grove Keeper** | Healing, thorns and wolves | Keeps everybody alive while the forest does the fighting. |
 
+![Ember lets the meteors fall](pictures/ember.jpg)
+
 Every hero has five abilities, an ultimate and three trees of traits. Some traits exclude each other, so you have to decide on a way. Points can be taken back at any time, and three builds can be saved per hero.
 
-![Traits](pictures/traits.jpg)
+| Traits | Omens |
+|---|---|
+| ![](pictures/traits.jpg) | ![](pictures/omens.jpg) |
 
 ## Places and bosses
 
@@ -38,6 +44,7 @@ Normal, Hard and Extreme lead deeper into the realm. Whoever wins on Extreme get
 
 - Weapon, armour, amulet and relic from common to legendary. How good the effects are is graded from D to S, legendary things also carry a power of their own
 - Good things are rare. The harder the night, the better the chances
+- Whatever falls comes to you by itself, everybody gets their own
 - What you do not need is melted down and becomes something new in the forge
 - Experience for every hero up to level 60, one trait point per level
 - Sigils for the Sanctum, which helps all heroes of a profile
@@ -62,4 +69,4 @@ The game looks for a new version when it starts, loads only the parts that chang
 
 ## Thanks to
 
-[Godot Engine](https://godotengine.org/license) (MIT), the typeface [Barlow](https://github.com/jpt/barlow) (SIL Open Font License 1.1, see `third-party/Barlow-OFL.txt`), Sonniss for the GameAudioGDC recordings and the musicians of OpenGameArt.org. Everything in detail: [CREDITS](third-party/CREDITS.md).
+[Godot Engine](https://godotengine.org/license) (MIT), the typefaces [Grenze](https://github.com/Omnibus-Type/Grenze) and [Grenze Gotisch](https://github.com/Omnibus-Type/Grenze-Gotisch) (SIL Open Font License 1.1, see `third-party/Fonts-OFL.txt`), Sonniss for the GameAudioGDC recordings and the musicians of OpenGameArt.org. Everything in detail: [CREDITS](third-party/CREDITS.md).

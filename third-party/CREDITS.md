@@ -1,9 +1,9 @@
 # Credits
 
-## Engine and typeface
+## Engine and typefaces
 
 - [Godot Engine](https://godotengine.org/license), MIT license
-- [Barlow](https://github.com/jpt/barlow), SIL Open Font License 1.1
+- [Grenze](https://github.com/Omnibus-Type/Grenze) and [Grenze Gotisch](https://github.com/Omnibus-Type/Grenze-Gotisch) by Omnibus-Type, SIL Open Font License 1.1
 
 ## Sounds
 
