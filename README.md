@@ -35,6 +35,8 @@ Fight your way through the night, phase by phase: clear the streets of the Sunle
 
 ![Ember on Lantern Row](pictures/ember.jpg)
 
+Attack in the dash and attack in the air are blows of their own, different for every hero, and each of them has two moves that nobody else can do: Tora rides on her spear, Brok punts his own boulder, Kiro bounces from one foe to the next.
+
 Every hero has five abilities, an ultimate and one long path of traits. It leads in one direction and forks eight times: at every fork you take one of two sides, and each side changes how the hero fights. Dax's shots explode, or his repeater becomes a heavy rifle that goes through everything. Kiro cuts twice, or sends blades of wind ahead. Points can be taken back at any time, and three builds can be saved per hero.
 
 | Traits | Omens |
