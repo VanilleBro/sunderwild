@@ -58,12 +58,13 @@ Below the nightmare lies the **Abyss**: every night is cursed in a different way
 
 ## Loot and growing stronger
 
-- Things have level 5, 10, 15, 20, 25 or 30, and every level has a fixed value. How good a thing is turns that value up or down by as much as half
-- The rarer, the better: at the same level a rare thing always beats a common one, and its effects are stronger too
+- Things have level 5, 10, 15, 20, 25 or 30, and every level has a fixed value. The main value and every effect have a grade from D to S: S is about seven times as strong as D
+- The rarer, the better the grades: a rare thing nearly always beats a common one, but now and then a lucky find turns that round
+- The Gear Score says in one number how good a thing is, with its main value, its effects and everything else. Every night tells you which score it asks for
 - Every hero has two weapons, two relics and two amulets, each for a different way of fighting. Weapons also make traits of the path stronger, even ones you have not learned
 - Pointing at a thing shows how much better or worse it is than what you wear
 - Good things are rare. The harder the night, the better the chances. Whatever falls comes to you by itself, everybody gets their own
-- In the forge you make exactly the thing you want, raise its level, or roll one of its effects again and keep the better one
+- In the forge you make exactly the thing you want, raise its level, or roll its main value or one of its effects again and keep the better one
 
 | Forge | Nights |
 |---|---|
