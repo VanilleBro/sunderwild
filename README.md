@@ -22,14 +22,20 @@ Fight your way through the night, phase by phase: clear the streets of the Sunle
 | **Oswin, the Grove Keeper** | Healing, thorns and wolves | Keeps everybody alive while the forest does the fighting. |
 | **Corvin, the Soul Reaper** | Scythe and souls | Mows down whole crowds, collects what is left of them and lets it loose again. |
 | **Puddles, the Royal Duck** | Quacks, eggs, nonsense | Was the king's bath duck. Now he wants his bath back. |
+| **Yrsa, the Winter Bow** | Ice arrows and snowstorm | Freezes foes and shatters them, a wolf of ice hunts at her side. |
+| **Brok, the Walking Mountain** | Hammer, stone, earthquakes | Slow, huge, and larger with every stone he collects. |
 
-| Corvin calls the Reaper | Puddles leads the parade |
+| Yrsa and her wolf | Brok breaks the ground |
+|---|---|
+| ![](pictures/yrsa.jpg) | ![](pictures/brok.jpg) |
+
+| Corvin calls the Reaper | Puddles says something |
 |---|---|
 | ![](pictures/corvin.jpg) | ![](pictures/puddles.jpg) |
 
 ![Ember lets the meteors fall](pictures/ember.jpg)
 
-Every hero has five abilities, an ultimate and three trees of traits. Some traits exclude each other, so you have to decide on a way. Points can be taken back at any time, and three builds can be saved per hero.
+Every hero has five abilities, an ultimate and one long path of traits. It leads in one direction and forks eight times: at every fork you take one of two sides, and each side changes how the hero fights. Dax's shots explode, or his repeater becomes a heavy rifle that goes through everything. Kiro cuts twice, or sends blades of wind ahead. Points can be taken back at any time, and three builds can be saved per hero.
 
 | Traits | Omens |
 |---|---|
@@ -46,12 +52,23 @@ Every hero has five abilities, an ultimate and three trees of traits. Some trait
 
 Normal, Hard and Extreme lead deeper into the realm. Whoever wins on Extreme gets into the Pit, where the nightmare levels have no end.
 
+Below the nightmare lies the **Abyss**: every night is cursed in a different way, the sky bleeds, and two bosses wait at the end. The best loot of the game falls here.
+
+![The Abyss](pictures/abyss.jpg)
+
 ## Loot and growing stronger
 
-- Weapon, armour, amulet and relic from common to legendary. How good the effects are is graded from D to S, legendary things also carry a power of their own. Pointing at a thing shows how much better or worse it is than what you wear
-- Good things are rare. The harder the night, the better the chances
-- Whatever falls comes to you by itself, everybody gets their own
-- What you do not need is melted down and becomes something new in the forge
+- Things have level 5, 10, 15, 20, 25 or 30, and every level has a fixed value. How good a thing is turns that value up or down by as much as half
+- The rarer, the better: at the same level a rare thing always beats a common one, and its effects are stronger too
+- Every hero has two weapons, two relics and two amulets, each for a different way of fighting. Weapons also make traits of the path stronger, even ones you have not learned
+- Pointing at a thing shows how much better or worse it is than what you wear
+- Good things are rare. The harder the night, the better the chances. Whatever falls comes to you by itself, everybody gets their own
+- In the forge you make exactly the thing you want, raise its level, or roll one of its effects again and keep the better one
+
+| Forge | Nights |
+|---|---|
+| ![](pictures/forge.jpg) | ![](pictures/modes.jpg) |
+
 - Experience for every hero up to level 60, one trait point per level
 - Sigils for the Sanctum, which helps all heroes of a profile
 - Several profiles, for example one for playing alone and one for playing with friends
